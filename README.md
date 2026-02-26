@@ -1,6 +1,12 @@
 # 💫 About Me:
 Motivated Computer Science student with strong skills in Java, data structures, and web development. Experienced in building academic and personal projects using modern technologies. Passionate about problem solving, learning new technologies, and developing efficient software solutions.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sreejay1804/Sreejay1804/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sreejay1804/Sreejay1804/output/github-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Sreejay1804/Sreejay1804/output/github-snake.svg" />
+</picture>
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_anexsh_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/Aneesh V](https://www.linkedin.com/in/aneesh0307/)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aneesh030705@gmail.com) 
